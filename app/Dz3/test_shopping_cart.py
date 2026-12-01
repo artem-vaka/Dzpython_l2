@@ -1,4 +1,4 @@
-from shopping_cart import ShoppingCart
+from Dz3.shopping_cart import ShoppingCart
 
 
 class TestShoppingCart:
