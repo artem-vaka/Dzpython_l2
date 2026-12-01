@@ -13,5 +13,5 @@ jobs:
         uses: astral-sh/setup-uv@v5
 
       - name: Run tests Dz4
-        working-directory: ./Dz4
+        working-directory: ./app/Dz4
         run: uv run pytest -v
