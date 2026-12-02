@@ -1,4 +1,3 @@
-"""ShoppingCart + Product - база для ДЗ (скопійовано з логіки ДЗ3)."""
 
 class Product:
     def __init__(self, name: str, price: float):
