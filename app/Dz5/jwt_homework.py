@@ -1,4 +1,4 @@
-"""Домашка: JWT - створити і запустити. Заміни 2 значення під себе."""
+
 import time
 from datetime import datetime, timedelta, timezone
 import jwt  # PyJWT : pip install PyJWT
