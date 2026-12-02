@@ -1,7 +1,7 @@
 
 import time
 from datetime import datetime, timedelta, timezone
-import jwt  # PyJWT : pip install PyJWT
+import jwt  
 
 
 MY_SURNAME = "Петренко"
