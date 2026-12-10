@@ -1,0 +1,17 @@
+name: pytest testing
+
+on: [push, pull_request]
+
+jobs:
+  testing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Run tests Dz4
+        working-directory: ./app/Dz4
+        run: uv run pytest -v
